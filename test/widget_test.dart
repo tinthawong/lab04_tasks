@@ -17,11 +17,11 @@ void main() {
     await tester.tap(find.byType(FloatingActionButton));
     await tester.pumpAndSettle();
     expect(find.text('Add Task · 67114587'), findsOneWidget);
-    await tester.enterText(find.byKey(const Key('titleField')), 'ส่ง Lab L4');
+    await tester.enterText(find.byKey(const Key('titleField')), 'Submit Lab L4');
     await tester.tap(find.text('Save'));
     await tester.pumpAndSettle();
     expect(find.text('Tasks · 67114587'), findsOneWidget);
-    expect(find.text('ส่ง Lab L4'), findsOneWidget);
+    expect(find.text('Submit Lab L4'), findsOneWidget);
     expect(find.byType(ListTile), findsNWidgets(3));
   });
 
